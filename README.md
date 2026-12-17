@@ -4,7 +4,7 @@ Full-Stack Web Developer (in training) based in Dubai, UAE. I build practical we
 
 Open to part-time, freelance and full-time opportunities in Dubai / remote. Ready to join a company and grow with a team.
 
-Live portfolio: https://muse.ai/s/portfolio-ay6xsxnxvxwavxkk/Zs3oEmdfGn3iZft3v8YTyQR4YqQ-mO8zvmAwRkeZdvo
+Live portfolio: https://mujaphphar.github.io/Ali-s-portfolio/
 
 ## What I build
 - Salon/clinic booking systems with time slots and confirmations
