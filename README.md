@@ -2,7 +2,7 @@
 
 Full-Stack Web Developer (in training) based in Dubai, UAE. I build practical web apps for small businesses — booking systems, e-commerce storefronts and admin dashboards.
 
-Open to part-time, freelance and full-time opportunities in Dubai / remote. Ready to join a company and grow with a team.
+Open to work anywhere in the UAE, Europe or the US — part-time, freelance & full-time. Ready to relocate for the right opportunity. Currently based in Dubai, UAE.
 
 Live portfolio: https://mujaphphar.github.io/Ali-s-portfolio/
 
