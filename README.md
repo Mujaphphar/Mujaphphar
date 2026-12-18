@@ -23,3 +23,7 @@ Express.js · EJS · Git & GitHub · React · TypeScript · Tailwind CSS · Data
 
 ## Featured project
 Ali-s-portfolio — my portfolio website with live demos of the projects above.
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/mujaphphar-ali-mu/
+- Portfolio: https://mujaphphar.github.io/Ali-s-portfolio/
